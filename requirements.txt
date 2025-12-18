@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+apscheduler
+motor
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+httpx
+email-validator
+sqlalchemy
+aiosqlite

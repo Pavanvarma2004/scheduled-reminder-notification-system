@@ -1,0 +1,36 @@
+{
+    "candidates": [
+      {
+        "_id": "675f1a2b3c4d5e6f7a8b9c10",
+        "name": "Ananya Sharma",
+        "email": "ananya.sharma@example.com",
+        "phone": "+91-98765-43210",
+        "role": "Backend Engineer",
+        "status": "active"
+      },
+      {
+        "_id": "675f1a2b3c4d5e6f7a8b9c11",
+        "name": "Rahul Verma",
+        "email": "rahul.verma@example.com",
+        "phone": "+91-87654-32109",
+        "role": "Backend Engineer",
+        "status": "active"
+      },
+      {
+        "_id": "675f1a2b3c4d5e6f7a8b9c12",
+        "name": "Priya Patel",
+        "email": "priya.patel@example.com",
+        "phone": "+91-76543-21098",
+        "role": "Senior Backend Engineer",
+        "status": "active"
+      },
+      {
+        "_id": "675f1a2b3c4d5e6f7a8b9c13",
+        "name": "Vikram Singh",
+        "email": "vikram.singh@example.com",
+        "phone": "+91-65432-10987",
+        "role": "Backend Engineer",
+        "status": "active"
+      }
+    ]
+  }
